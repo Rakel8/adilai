@@ -1,0 +1,8 @@
+# Tested on Windows with Python 3.13.0 inside isolated .venv
+numpy==2.5.5
+pandas==3.1.2
+scikit-learn==1.10.0
+fairlearn==0.15.0
+streamlit==1.68.0
+plotly==7.2.0
+pytest==9.2.0

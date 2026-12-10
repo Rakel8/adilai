@@ -1,0 +1,33 @@
+# Virtual environments & Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Credentials, secrets & machine-specific configuration
+.env
+.env.*
+*.pem
+*.key
+.streamlit/secrets.toml
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Internal review artifacts, snapshots, generated archives & temporary files
+review/
+*.zip
+*.log
+*.tmp
+*.bak
+build_*.py
+
+# Lecturer assignment document (excluded unless public redistribution is authorized)
+references/*.docx

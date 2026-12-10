@@ -1,0 +1,329 @@
+{
+  "config": {
+    "random_state": 42,
+    "test_size": 0.2,
+    "n_total": 4424,
+    "n_train": 3539,
+    "n_test": 885,
+    "train_positive_rate": 0.248375,
+    "test_positive_rate": 0.248588,
+    "n_features_raw": 14,
+    "n_features_encoded": 195
+  },
+  "reweighing_weights_train": {
+    "A=0, Y=0": 1.073283,
+    "A=0, Y=1": 0.828759,
+    "A=1, Y=0": 0.887633,
+    "A=1, Y=1": 1.620975
+  },
+  "primary_gender_excluded": {
+    "baseline": {
+      "overall": {
+        "accuracy": 0.758192,
+        "balanced_accuracy": 0.586637,
+        "precision": 0.529412,
+        "recall": 0.245455,
+        "f1": 0.335404,
+        "selection_rate": 0.115254,
+        "confusion_matrix": {
+          "tn": 617,
+          "fp": 48,
+          "fn": 166,
+          "tp": 54
+        }
+      },
+      "fairness": {
+        "demographic_parity_difference": 0.120198,
+        "equalized_odds_difference": 0.185661
+      },
+      "by_group": {
+        "Female (0)": {
+          "count": 569,
+          "selection_rate": 0.158172,
+          "tpr": 0.280899,
+          "fpr": 0.102302,
+          "fnr": 0.719101,
+          "accuracy": 0.704745
+        },
+        "Male (1)": {
+          "count": 316,
+          "selection_rate": 0.037975,
+          "tpr": 0.095238,
+          "fpr": 0.029197,
+          "fnr": 0.904762,
+          "accuracy": 0.85443
+        }
+      }
+    },
+    "reweighed": {
+      "overall": {
+        "accuracy": 0.750282,
+        "balanced_accuracy": 0.563124,
+        "precision": 0.494118,
+        "recall": 0.190909,
+        "f1": 0.27541,
+        "selection_rate": 0.096045,
+        "confusion_matrix": {
+          "tn": 622,
+          "fp": 43,
+          "fn": 178,
+          "tp": 42
+        }
+      },
+      "fairness": {
+        "demographic_parity_difference": 0.080477,
+        "equalized_odds_difference": 0.118245
+      },
+      "by_group": {
+        "Female (0)": {
+          "count": 569,
+          "selection_rate": 0.12478,
+          "tpr": 0.213483,
+          "fpr": 0.084399,
+          "fnr": 0.786517,
+          "accuracy": 0.695958
+        },
+        "Male (1)": {
+          "count": 316,
+          "selection_rate": 0.044304,
+          "tpr": 0.095238,
+          "fpr": 0.036496,
+          "fnr": 0.904762,
+          "accuracy": 0.848101
+        }
+      }
+    }
+  },
+  "secondary_audits_on_primary_predictions": {
+    "Displaced_baseline": {
+      "overall": {
+        "accuracy": 0.758192,
+        "balanced_accuracy": 0.586637,
+        "precision": 0.529412,
+        "recall": 0.245455,
+        "f1": 0.335404,
+        "selection_rate": 0.115254,
+        "confusion_matrix": {
+          "tn": 617,
+          "fp": 48,
+          "fn": 166,
+          "tp": 54
+        }
+      },
+      "fairness": {
+        "demographic_parity_difference": 0.045577,
+        "equalized_odds_difference": 0.051786
+      },
+      "by_group": {
+        "Displaced (1)": {
+          "count": 486,
+          "selection_rate": 0.135802,
+          "tpr": 0.264286,
+          "fpr": 0.083815,
+          "fnr": 0.735714,
+          "accuracy": 0.728395
+        },
+        "Not Displaced (0)": {
+          "count": 399,
+          "selection_rate": 0.090226,
+          "tpr": 0.2125,
+          "fpr": 0.059561,
+          "fnr": 0.7875,
+          "accuracy": 0.794486
+        }
+      }
+    },
+    "Displaced_reweighed": {
+      "overall": {
+        "accuracy": 0.750282,
+        "balanced_accuracy": 0.563124,
+        "precision": 0.494118,
+        "recall": 0.190909,
+        "f1": 0.27541,
+        "selection_rate": 0.096045,
+        "confusion_matrix": {
+          "tn": 622,
+          "fp": 43,
+          "fn": 178,
+          "tp": 42
+        }
+      },
+      "fairness": {
+        "demographic_parity_difference": 0.015161,
+        "equalized_odds_difference": 0.033929
+      },
+      "by_group": {
+        "Displaced (1)": {
+          "count": 486,
+          "selection_rate": 0.102881,
+          "tpr": 0.178571,
+          "fpr": 0.072254,
+          "fnr": 0.821429,
+          "accuracy": 0.711934
+        },
+        "Not Displaced (0)": {
+          "count": 399,
+          "selection_rate": 0.087719,
+          "tpr": 0.2125,
+          "fpr": 0.056426,
+          "fnr": 0.7875,
+          "accuracy": 0.796992
+        }
+      }
+    },
+    "AgeGroup_baseline": {
+      "overall": {
+        "accuracy": 0.758192,
+        "balanced_accuracy": 0.586637,
+        "precision": 0.529412,
+        "recall": 0.245455,
+        "f1": 0.335404,
+        "selection_rate": 0.115254,
+        "confusion_matrix": {
+          "tn": 617,
+          "fp": 48,
+          "fn": 166,
+          "tp": 54
+        }
+      },
+      "fairness": {
+        "demographic_parity_difference": 0.157633,
+        "equalized_odds_difference": 0.234012
+      },
+      "by_group": {
+        "<=20": {
+          "count": 523,
+          "selection_rate": 0.179732,
+          "tpr": 0.296512,
+          "fpr": 0.122507,
+          "fnr": 0.703488,
+          "accuracy": 0.686424
+        },
+        ">20": {
+          "count": 362,
+          "selection_rate": 0.022099,
+          "tpr": 0.0625,
+          "fpr": 0.015924,
+          "fnr": 0.9375,
+          "accuracy": 0.861878
+        }
+      }
+    },
+    "AgeGroup_reweighed": {
+      "overall": {
+        "accuracy": 0.750282,
+        "balanced_accuracy": 0.563124,
+        "precision": 0.494118,
+        "recall": 0.190909,
+        "f1": 0.27541,
+        "selection_rate": 0.096045,
+        "confusion_matrix": {
+          "tn": 622,
+          "fp": 43,
+          "fn": 178,
+          "tp": 42
+        }
+      },
+      "fairness": {
+        "demographic_parity_difference": 0.134477,
+        "equalized_odds_difference": 0.164244
+      },
+      "by_group": {
+        "<=20": {
+          "count": 523,
+          "selection_rate": 0.151052,
+          "tpr": 0.226744,
+          "fpr": 0.11396,
+          "fnr": 0.773256,
+          "accuracy": 0.669216
+        },
+        ">20": {
+          "count": 362,
+          "selection_rate": 0.016575,
+          "tpr": 0.0625,
+          "fpr": 0.009554,
+          "fnr": 0.9375,
+          "accuracy": 0.867403
+        }
+      }
+    }
+  },
+  "diagnostic_gender_included": {
+    "baseline": {
+      "overall": {
+        "accuracy": 0.761582,
+        "balanced_accuracy": 0.60258,
+        "precision": 0.538462,
+        "recall": 0.286364,
+        "f1": 0.373887,
+        "selection_rate": 0.132203,
+        "confusion_matrix": {
+          "tn": 611,
+          "fp": 54,
+          "fn": 157,
+          "tp": 63
+        }
+      },
+      "fairness": {
+        "demographic_parity_difference": 0.190858,
+        "equalized_odds_difference": 0.324505
+      },
+      "by_group": {
+        "Female (0)": {
+          "count": 569,
+          "selection_rate": 0.200351,
+          "tpr": 0.348315,
+          "fpr": 0.132992,
+          "fnr": 0.651685,
+          "accuracy": 0.704745
+        },
+        "Male (1)": {
+          "count": 316,
+          "selection_rate": 0.009494,
+          "tpr": 0.02381,
+          "fpr": 0.007299,
+          "fnr": 0.97619,
+          "accuracy": 0.863924
+        }
+      }
+    },
+    "reweighed": {
+      "overall": {
+        "accuracy": 0.748023,
+        "balanced_accuracy": 0.557057,
+        "precision": 0.481481,
+        "recall": 0.177273,
+        "f1": 0.259136,
+        "selection_rate": 0.091525,
+        "confusion_matrix": {
+          "tn": 623,
+          "fp": 42,
+          "fn": 181,
+          "tp": 39
+        }
+      },
+      "fairness": {
+        "demographic_parity_difference": 0.03407,
+        "equalized_odds_difference": 0.045746
+      },
+      "by_group": {
+        "Female (0)": {
+          "count": 569,
+          "selection_rate": 0.103691,
+          "tpr": 0.168539,
+          "fpr": 0.074169,
+          "fnr": 0.831461,
+          "accuracy": 0.688928
+        },
+        "Male (1)": {
+          "count": 316,
+          "selection_rate": 0.06962,
+          "tpr": 0.214286,
+          "fpr": 0.047445,
+          "fnr": 0.785714,
+          "accuracy": 0.85443
+        }
+      }
+    }
+  }
+}
